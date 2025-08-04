@@ -1,0 +1,175 @@
+{
+	"info": {
+		"_postman_id": "8ae4be5f-e2a7-47a5-a2a3-01de40d4b7c6",
+		"name": "Ticketing Test",
+		"schema": "https://schema.getpostman.com/json/collection/v2.0.0/collection.json",
+		"_exporter_id": "17542343"
+	},
+	"item": [
+		{
+			"name": "http://localhost:5192/auth/login",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"email\": \"admin@example.com\",\r\n  \"password\": \"Admin123!\"\r\n}\r\n",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": "http://localhost:5192/auth/login"
+			},
+			"response": []
+		},
+		{
+			"name": "http://localhost:5192/auth/login",
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"email\": \"employee@example.com\",\r\n  \"password\": \"Employee123!\"\r\n}\r\n",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": "http://localhost:5192/auth/login"
+			},
+			"response": []
+		},
+		{
+			"name": "http://localhost:5192/tickets",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": {
+						"token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJodHRwOi8vc2NoZW1hcy54bWxzb2FwLm9yZy93cy8yMDA1LzA1L2lkZW50aXR5L2NsYWltcy9uYW1laWRlbnRpZmllciI6IjM1NmU3YWE3LTM5YzAtNDdkYS04ZGQyLTVhNmI5MzA0MDA0NyIsImh0dHA6Ly9zY2hlbWFzLnhtbHNvYXAub3JnL3dzLzIwMDUvMDUvaWRlbnRpdHkvY2xhaW1zL2VtYWlsYWRkcmVzcyI6ImVtcGxveWVlQGV4YW1wbGUuY29tIiwiaHR0cDovL3NjaGVtYXMubWljcm9zb2Z0LmNvbS93cy8yMDA4LzA2L2lkZW50aXR5L2NsYWltcy9yb2xlIjoiRW1wbG95ZWUiLCJleHAiOjE3NTQyODEyNjEsImlzcyI6IlRpY2tldGluZ1N5c3RlbSIsImF1ZCI6IlRpY2tldGluZ1N5c3RlbVVzZXJzIn0.bpfjj4vFw0IiGQZVR19KZTg2_7kE7E_gtPGfolHZP_8"
+					}
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"title\": \"مشکل ورود به سیستم\",\r\n  \"description\": \"خطای 500 هنگام ورود\",\r\n  \"priority\": 2\r\n}\r\n",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": "http://localhost:5192/tickets"
+			},
+			"response": []
+		},
+		{
+			"name": "http://localhost:5192/tickets/my",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": {
+						"token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJodHRwOi8vc2NoZW1hcy54bWxzb2FwLm9yZy93cy8yMDA1LzA1L2lkZW50aXR5L2NsYWltcy9uYW1laWRlbnRpZmllciI6IjM1NmU3YWE3LTM5YzAtNDdkYS04ZGQyLTVhNmI5MzA0MDA0NyIsImh0dHA6Ly9zY2hlbWFzLnhtbHNvYXAub3JnL3dzLzIwMDUvMDUvaWRlbnRpdHkvY2xhaW1zL2VtYWlsYWRkcmVzcyI6ImVtcGxveWVlQGV4YW1wbGUuY29tIiwiaHR0cDovL3NjaGVtYXMubWljcm9zb2Z0LmNvbS93cy8yMDA4LzA2L2lkZW50aXR5L2NsYWltcy9yb2xlIjoiRW1wbG95ZWUiLCJleHAiOjE3NTQyODIxMDgsImlzcyI6IlRpY2tldGluZ1N5c3RlbSIsImF1ZCI6IlRpY2tldGluZ1N5c3RlbVVzZXJzIn0.PqcXXeegnkYsZ_0RiHhcD_ADZj9Jw3QL_TEqpyS5O0g"
+					}
+				},
+				"method": "GET",
+				"header": [],
+				"url": "http://localhost:5192/tickets/my"
+			},
+			"response": []
+		},
+		{
+			"name": "http://localhost:5192/tickets",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": {
+						"token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJodHRwOi8vc2NoZW1hcy54bWxzb2FwLm9yZy93cy8yMDA1LzA1L2lkZW50aXR5L2NsYWltcy9uYW1laWRlbnRpZmllciI6IjVhYmU3MzA1LTFmOWQtNDAwMC1hY2YwLTBlYTE4NzYwYjZiMSIsImh0dHA6Ly9zY2hlbWFzLnhtbHNvYXAub3JnL3dzLzIwMDUvMDUvaWRlbnRpdHkvY2xhaW1zL2VtYWlsYWRkcmVzcyI6ImFkbWluQGV4YW1wbGUuY29tIiwiaHR0cDovL3NjaGVtYXMubWljcm9zb2Z0LmNvbS93cy8yMDA4LzA2L2lkZW50aXR5L2NsYWltcy9yb2xlIjoiQWRtaW4iLCJleHAiOjE3NTQyODIyMTgsImlzcyI6IlRpY2tldGluZ1N5c3RlbSIsImF1ZCI6IlRpY2tldGluZ1N5c3RlbVVzZXJzIn0.yOkFNK-F3kJ7cCSxEDWQwWzuWvvtz3H6ALRYYOh770A"
+					}
+				},
+				"method": "GET",
+				"header": [],
+				"url": "http://localhost:5192/tickets"
+			},
+			"response": []
+		},
+		{
+			"name": "http://localhost:5192/tickets/57f55278-9fd6-4393-ac9f-8ddcbab4954c",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": {
+						"token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJodHRwOi8vc2NoZW1hcy54bWxzb2FwLm9yZy93cy8yMDA1LzA1L2lkZW50aXR5L2NsYWltcy9uYW1laWRlbnRpZmllciI6IjVhYmU3MzA1LTFmOWQtNDAwMC1hY2YwLTBlYTE4NzYwYjZiMSIsImh0dHA6Ly9zY2hlbWFzLnhtbHNvYXAub3JnL3dzLzIwMDUvMDUvaWRlbnRpdHkvY2xhaW1zL2VtYWlsYWRkcmVzcyI6ImFkbWluQGV4YW1wbGUuY29tIiwiaHR0cDovL3NjaGVtYXMubWljcm9zb2Z0LmNvbS93cy8yMDA4LzA2L2lkZW50aXR5L2NsYWltcy9yb2xlIjoiQWRtaW4iLCJleHAiOjE3NTQyODIyMTgsImlzcyI6IlRpY2tldGluZ1N5c3RlbSIsImF1ZCI6IlRpY2tldGluZ1N5c3RlbVVzZXJzIn0.yOkFNK-F3kJ7cCSxEDWQwWzuWvvtz3H6ALRYYOh770A"
+					}
+				},
+				"method": "PUT",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"status\": 1,\r\n  \"assignedToUserId\": \"356E7AA7-39C0-47DA-8DD2-5A6B93040047\"\r\n}\r\n",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": "http://localhost:5192/tickets/57f55278-9fd6-4393-ac9f-8ddcbab4954c"
+			},
+			"response": []
+		},
+		{
+			"name": "http://localhost:5192/tickets/stats",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": {
+						"token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJodHRwOi8vc2NoZW1hcy54bWxzb2FwLm9yZy93cy8yMDA1LzA1L2lkZW50aXR5L2NsYWltcy9uYW1laWRlbnRpZmllciI6IjVhYmU3MzA1LTFmOWQtNDAwMC1hY2YwLTBlYTE4NzYwYjZiMSIsImh0dHA6Ly9zY2hlbWFzLnhtbHNvYXAub3JnL3dzLzIwMDUvMDUvaWRlbnRpdHkvY2xhaW1zL2VtYWlsYWRkcmVzcyI6ImFkbWluQGV4YW1wbGUuY29tIiwiaHR0cDovL3NjaGVtYXMubWljcm9zb2Z0LmNvbS93cy8yMDA4LzA2L2lkZW50aXR5L2NsYWltcy9yb2xlIjoiQWRtaW4iLCJleHAiOjE3NTQyODIyMTgsImlzcyI6IlRpY2tldGluZ1N5c3RlbSIsImF1ZCI6IlRpY2tldGluZ1N5c3RlbVVzZXJzIn0.yOkFNK-F3kJ7cCSxEDWQwWzuWvvtz3H6ALRYYOh770A"
+					}
+				},
+				"method": "GET",
+				"header": [],
+				"url": "http://localhost:5192/tickets/stats"
+			},
+			"response": []
+		},
+		{
+			"name": "http://localhost:5192/tickets/57f55278-9fd6-4393-ac9f-8ddcbab4954c",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": {
+						"token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJodHRwOi8vc2NoZW1hcy54bWxzb2FwLm9yZy93cy8yMDA1LzA1L2lkZW50aXR5L2NsYWltcy9uYW1laWRlbnRpZmllciI6IjVhYmU3MzA1LTFmOWQtNDAwMC1hY2YwLTBlYTE4NzYwYjZiMSIsImh0dHA6Ly9zY2hlbWFzLnhtbHNvYXAub3JnL3dzLzIwMDUvMDUvaWRlbnRpdHkvY2xhaW1zL2VtYWlsYWRkcmVzcyI6ImFkbWluQGV4YW1wbGUuY29tIiwiaHR0cDovL3NjaGVtYXMubWljcm9zb2Z0LmNvbS93cy8yMDA4LzA2L2lkZW50aXR5L2NsYWltcy9yb2xlIjoiQWRtaW4iLCJleHAiOjE3NTQyODIyMTgsImlzcyI6IlRpY2tldGluZ1N5c3RlbSIsImF1ZCI6IlRpY2tldGluZ1N5c3RlbVVzZXJzIn0.yOkFNK-F3kJ7cCSxEDWQwWzuWvvtz3H6ALRYYOh770A"
+					}
+				},
+				"method": "GET",
+				"header": [],
+				"url": "http://localhost:5192/tickets/57f55278-9fd6-4393-ac9f-8ddcbab4954c"
+			},
+			"response": []
+		},
+		{
+			"name": "http://localhost:5192/tickets/57f55278-9fd6-4393-ac9f-8ddcbab4954c",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": {
+						"token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJodHRwOi8vc2NoZW1hcy54bWxzb2FwLm9yZy93cy8yMDA1LzA1L2lkZW50aXR5L2NsYWltcy9uYW1laWRlbnRpZmllciI6IjVhYmU3MzA1LTFmOWQtNDAwMC1hY2YwLTBlYTE4NzYwYjZiMSIsImh0dHA6Ly9zY2hlbWFzLnhtbHNvYXAub3JnL3dzLzIwMDUvMDUvaWRlbnRpdHkvY2xhaW1zL2VtYWlsYWRkcmVzcyI6ImFkbWluQGV4YW1wbGUuY29tIiwiaHR0cDovL3NjaGVtYXMubWljcm9zb2Z0LmNvbS93cy8yMDA4LzA2L2lkZW50aXR5L2NsYWltcy9yb2xlIjoiQWRtaW4iLCJleHAiOjE3NTQyODIyMTgsImlzcyI6IlRpY2tldGluZ1N5c3RlbSIsImF1ZCI6IlRpY2tldGluZ1N5c3RlbVVzZXJzIn0.yOkFNK-F3kJ7cCSxEDWQwWzuWvvtz3H6ALRYYOh770A"
+					}
+				},
+				"method": "DELETE",
+				"header": [],
+				"url": "http://localhost:5192/tickets/57f55278-9fd6-4393-ac9f-8ddcbab4954c"
+			},
+			"response": []
+		}
+	]
+}
